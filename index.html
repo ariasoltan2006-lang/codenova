@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CodeNova - آموزش برنامه‌نویسی و فروش پروژه‌های حرفه‌ای">
+    <title>CodeNova | دنیای برنامه‌نویسی</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #07111f;
+            color: white;
+            line-height: 1.8;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #0d1b2d;
+            border-bottom: 1px solid #12334b;
+        }
+
+        .logo {
+            color: #00e5ff;
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00e5ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #00e5ff;
+        }
+
+        .hero p {
+            color: #b8c7d9;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #00d9f5;
+            color: #07111f;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #00e5ff;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #102238;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #183b55;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #00e5ff;
+        }
+
+        .card h3 {
+            color: #00e5ff;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #c2cede;
+        }
+
+        footer {
+            background: #0d1b2d;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            color: #aab8c8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 5px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">CodeNova</div>
+
+        <nav>
+            <a href="#home">خانه</a>
+            <a href="#courses">دوره‌ها</a>
+            <a href="#projects">پروژه‌ها</a>
+            <a href="#contact">تماس</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>به دنیای <span>CodeNova</span> خوش آمدید</h1>
+        <p>برنامه‌نویسی را یاد بگیر، پروژه بساز و آینده خودت را طراحی کن.</p>
+        <a href="#courses" class="btn">شروع یادگیری</a>
+    </section>
+
+    <section class="section" id="courses">
+        <h2>دوره‌های آموزشی</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>HTML</h3>
+                <p>ساختار صفحات وب را از پایه یاد بگیر.</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>طراحی زیبا و حرفه‌ای وب‌سایت‌ها.</p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>به وب‌سایت خود قابلیت‌های تعاملی اضافه کن.</p>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>برنامه‌نویسی قدرتمند و کاربردی را بیاموز.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="projects">
+        <h2>پروژه‌های برنامه‌نویسی</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>پروژه‌های رایگان</h3>
+                <p>نمونه‌کدها و پروژه‌های رایگان برای تمرین.</p>
+            </div>
+
+            <div class="card">
+                <h3>پروژه‌های ویژه</h3>
+                <p>پروژه‌های حرفه‌ای و کدهای آماده.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 CodeNova. All Rights Reserved.</p>
+        <p>All content and source code are protected.</p>
+    </footer>
+
+</body>
+</html>
